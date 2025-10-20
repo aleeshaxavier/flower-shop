@@ -1,0 +1,213 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+:root {
+    --meroon: rgb(149, 35, 35);
+}
+
+.nav-item i {
+    color: rgb(197, 189, 178);
+    font-size: 40px;
+}
+
+.nav-items {
+    font-size: 20px;
+
+}
+
+.nav-item button {
+    background-color: var(--meroon);
+    color: white;
+    font-weight: 600;
+}
+
+.nav-item button:hover {
+    background-color: transparent;
+    color: var(--meroon);
+    border: 2px solid var(--meroon);
+
+}
+
+@media(max-width:600px) {
+    .nav-item i {
+        display: none;
+    }
+
+    .welcome h1 {
+        font-size: 70px;
+    }
+}
+
+.main {
+    background-image: url(./photo/images.jpeg);
+    height: 100vh;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+.welcome {
+    padding-left: 5%;
+    padding-top: 16%;
+    color: white;
+}
+
+.welcome h1 {
+    font-size: 105px;
+
+}
+
+#sample {
+    background-color: rgba(0, 0, 0, 0.24);
+    height: 100vh;
+}
+
+.work {
+    height: 100%;
+    width: 100%;
+}
+
+.work h1 {
+    padding-top: 5%;
+    padding-bottom: 3%;
+}
+
+.work p {
+    font-size: 20px;
+    font-weight: 500;
+    padding: 20ppx 0;
+}
+
+.card-body a {
+    border: 1px solid var(--meroon);
+    color: var(--meroon);
+    margin-top: 5%;
+
+}
+
+.card-body a:hover {
+    background: var(--meroon);
+    color: white;
+}
+
+
+
+.img {
+    height: 400px;
+    width: 100%;
+    border: 6px solid var(--meroon);
+    padding-top: 4%;
+    padding-left: 4%;
+
+}
+
+.hr {
+    width: 20%;
+    height: 5px;
+    background-color: var(--meroon);
+}
+
+.ht {
+    color: var(--meroon);
+}
+
+.view button {
+    border: 2px solid var(--meroon);
+    color: var(--meroon);
+    font-weight: 600;
+
+}
+
+.view button:hover {
+    background-color: var(--meroon);
+    color: white;
+}
+
+.t {
+    text-align: justify;
+    padding-right: 10%;
+    padding-top: 10%;
+    font-size: 6px;
+
+}
+
+#gallery {
+    padding-top: 5%;
+}
+
+#gallery h2 {
+    font-weight: 600;
+}
+
+.imgContent {
+    background-color: black;
+    width: 60%;
+    padding: 3%;
+    color: white;
+    position: absolute;
+    bottom: 0;
+}
+
+.imgContent h5 {
+    text-align: center;
+}
+
+.img1 {
+    position: relative;
+}
+
+#gallery button {
+    border: 2px solid var(--meroon);
+    color: var(--meroon);
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#gallery button:hover {
+    background-color: var(--meroon);
+    color: white;
+}
+
+.text {
+
+    padding-top: 5%;
+    padding-bottom: 5%;
+}
+
+.tj {
+    color: var(--meroon);
+    font-weight: bold;
+}
+
+.card-text {
+    text-align: justify;
+}
+
+.footer {
+    background-color: var(--meroon);
+    color: white;
+    padding: 5% 5% 10% 5%;
+}
+
+.footer h3 {
+    text-align: center;
+    padding-bottom: 10%;
+}
+
+.abo p {
+    text-align: justify;
+}
+
+.Navigation li {
+    text-align: justify;
+
+}
